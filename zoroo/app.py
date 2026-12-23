@@ -167,7 +167,7 @@ def payment():
 
     booking_data = session['booking_flow']
     booking_id = str(uuid.uuid4())[:8]
-    booking_data['booking_id'] = booking_id
+    booking_data['bookid'] = booking_id
     booking_data['email'] = session['user']
     booking_data['payment_method'] = request.form.get('method')
     booking_data['payment_reference'] = request.form.get('reference')
