@@ -20,7 +20,7 @@ sns = boto3.client('sns', region_name=REGION)
 users_table = dynamodb.Table('travel-users')
 bookings_table = dynamodb.Table('bookings')
 
-SNS_TOPIC_ARN = "arn:aws:sns:ap-south-1:197120514385:sandeep:8e34dada-681a-43ed-8697-4f6d54480bdf"
+SNS_TOPIC_ARN = "arn:aws:sns:ap-south-2:190936935724:my-topic:ccde5c1d-3b7b-47a4-996b-4143a776b23d"
 
 # ---------------- STATIC DATA ----------------
 bus_data = [
