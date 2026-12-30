@@ -13,14 +13,14 @@ app.secret_key = os.environ.get("FLASK_SECRET_KEY", "generate-a-long-random-stri
 
 # ---------------- AWS CONNECTION ----------------
 # It is better to rely on EC2 IAM Roles than hardcoded regions if possible
-REGION = os.environ.get("AWS_REGION", "ap-south-1")
+REGION = os.environ.get("AWS_REGION", "ap-south-2")
 dynamodb = boto3.resource('dynamodb', region_name=REGION)
 sns = boto3.client('sns', region_name=REGION)
 
 users_table = dynamodb.Table('travel-users')
 bookings_table = dynamodb.Table('bookings')
 
-SNS_TOPIC_ARN = "arn:aws:sns:ap-south-2:190936935724:my-topic:ccde5c1d-3b7b-47a4-996b-4143a776b23d"
+SNS_TOPIC_ARN = "arn:aws:sns:ap-south-2:190936935724:my-topic"
 
 # ---------------- STATIC DATA ----------------
 bus_data = [
